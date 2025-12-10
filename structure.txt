@@ -1,0 +1,41 @@
+onehux-website/
+├── public/
+│   └── favicon.ico
+├── src/
+│   ├── api/
+│   │   ├── client.ts
+│   │   └── auth.ts
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Header.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   └── Layout.tsx
+│   │   ├── ui/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Input.tsx
+│   │   │   └── Card.tsx
+│   │   └── ProtectedRoute.tsx
+│   ├── pages/
+│   │   ├── Home.tsx
+│   │   ├── About.tsx
+│   │   ├── Contact.tsx
+│   │   ├── Login.tsx
+│   │   ├── Signup.tsx
+│   │   └── Dashboard.tsx
+│   ├── stores/
+│   │   └── authStore.ts
+│   ├── types/
+│   │   └── index.ts
+│   ├── utils/
+│   │   ├── validation.ts
+│   │   └── storage.ts
+│   ├── App.tsx
+│   ├── index.tsx
+│   └── index.css
+├── .gitignore
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── tailwind.config.js
+
